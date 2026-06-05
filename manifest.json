@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "ZenFocus Portal",
+  "version": "1.0.0",
+  "description": "A spatial new tab experience — your tabs as glowing orbs on an infinite dark canvas, with deep focus mode, smart hibernation, and auto-grouping constellations.",
+  "permissions": [
+    "tabs",
+    "storage",
+    "alarms",
+    "declarativeNetRequest",
+    "favicon"
+  ],
+  "chrome_url_overrides": {
+    "newtab": "newtab.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "128": "icon128.png"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["blocked.html", "icon128.png"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}

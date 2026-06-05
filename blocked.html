@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stay Focused — ZenFocus</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="blocked.css">
+</head>
+<body>
+  <div class="blocked-container">
+    <!-- Breathing circle -->
+    <div class="breath-ring-outer">
+      <div class="breath-ring-middle">
+        <div class="breath-ring-inner">
+          <div class="breath-core">
+            <svg class="breath-icon" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"/>
+              <path d="M12 2a7 7 0 0 0 0 14 5 5 0 0 1 0-10 3 3 0 0 0 0 6"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <h1 class="blocked-title">Stay Focused</h1>
+    <p class="blocked-subtitle">This site is blocked during your focus session.</p>
+    <p class="blocked-message">Breathe in… breathe out…</p>
+
+    <div class="session-info">
+      <div class="session-timer" id="session-timer">--:--</div>
+      <span class="session-label">remaining</span>
+    </div>
+
+    <p class="blocked-encouragement" id="encouragement">You're doing great. Stay with it.</p>
+
+    <button class="go-back-btn" id="go-back-btn">← Go Back</button>
+  </div>
+
+  <script src="blocked.js"></script>
+</body>
+</html>
